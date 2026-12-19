@@ -35,7 +35,6 @@ Today I'm the **sole developer at Eletro Transol Tecnologia**, a logistics compa
     <td align="center"><h3>126</h3><sub>database tables</sub></td>
     <td align="center"><h3>400+</h3><sub>API routes</sub></td>
     <td align="center"><h3>1,000+</h3><sub>orders / month via my app</sub></td>
-    <td align="center"><h3>🥉</h3><sub>Amazon Hacking 2025</sub></td>
   </tr>
 </table>
 
@@ -73,7 +72,7 @@ Today I'm the **sole developer at Eletro Transol Tecnologia**, a logistics compa
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/yanmathzz/tep-token-vista">🌳 TEP · Tokenização Empresarial Paraense</a></h4>
-      🥉 <b>3rd place at Amazon Hacking 2025</b> (backed by Vale, Accenture and Wipro). Blockchain platform that tokenizes Amazon bioeconomy products for small-business financial inclusion. I was Lead Developer.
+      Blockchain platform that tokenizes Amazon bioeconomy products for small-business financial inclusion. I was Lead Developer.
       <br><br>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
