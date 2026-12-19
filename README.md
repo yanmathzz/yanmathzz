@@ -29,15 +29,6 @@ I'm a **Full Stack Software Engineer** with a **Computer Engineering degree** (C
 
 Today I'm the **sole developer at Eletro Transol Tecnologia**, a logistics company in Belém, where I built the company's whole digital ecosystem from scratch.
 
-<table>
-  <tr>
-    <td align="center"><h3>53</h3><sub>screens in production</sub></td>
-    <td align="center"><h3>126</h3><sub>database tables</sub></td>
-    <td align="center"><h3>400+</h3><sub>API routes</sub></td>
-    <td align="center"><h3>1,000+</h3><sub>orders / month via my app</sub></td>
-  </tr>
-</table>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b26,50:7aa2f7,100:1a1b26&height=2" alt="" />
 
 ## 🏗️ What I've Built
